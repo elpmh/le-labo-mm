@@ -691,6 +691,23 @@
   "tier": "investment"
  },
  {
+  "name": "Pochette",
+  "piece": "Pochette cadeau",
+  "category": "Other",
+  "categoryFr": "Autres",
+  "price": 4.9,
+  "colors": [],
+  "colorsFr": [],
+  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/Joliesattentions_32.jpg?v=1796308646",
+  "url": "https://martinmartin-paris.com/products/pochette-cadeau",
+  "available": false,
+  "persona": "Difficile à ranger — et c'est très bien ainsi. Elle reste dans les tons et laisse la coupe s'exprimer. Une icône du mardi — la vraie vie, bien menée.",
+  "occasion": "everyday",
+  "palette": "neutral",
+  "boldness": "quiet",
+  "tier": "accessible"
+ },
+ {
   "name": "Prosper",
   "piece": "Veste Prosper",
   "category": "Jackets & Coats",
