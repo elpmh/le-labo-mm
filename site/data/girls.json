@@ -207,18 +207,18 @@
   "categoryFr": "Mailles",
   "price": 160.0,
   "colors": [
-   "red"
+   "black"
   ],
   "colorsFr": [
-   "rouge"
+   "noir"
   ],
-  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/FW26BMARRT001_FW26PCONMA007_1.jpg?v=1784716264",
-  "url": "https://martinmartin-paris.com/products/pull-connie-rouge",
+  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260630_MartinMartin_1162_BasseDef.jpg?v=1784716455",
+  "url": "https://martinmartin-paris.com/products/pull-connie-noir",
   "available": true,
-  "persona": "C'est l'amie dont on veut toujours voler le pull. Elle n'a pas peur de la couleur, ni des regards. Une icône du mardi — la vraie vie, bien menée.",
+  "persona": "C'est l'amie dont on veut toujours voler le pull. Sa palette tient de l'encre et de l'ombre — elle gomme la couleur. Une icône du mardi — la vraie vie, bien menée.",
   "occasion": "everyday",
-  "palette": "bold",
-  "boldness": "bold",
+  "palette": "dark",
+  "boldness": "quiet",
   "tier": "mid"
  },
  {
