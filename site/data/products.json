@@ -2787,7 +2787,7 @@
    },
    {
     "size": "40",
-    "available": true
+    "available": false
    },
    {
     "size": "42",
@@ -7595,10 +7595,10 @@
   "sizes": [
    {
     "size": "Default Title",
-    "available": true
+    "available": false
    }
   ],
-  "anyAvailable": true,
+  "anyAvailable": false,
   "tags": [
    "accessoire",
    "bijoux",
