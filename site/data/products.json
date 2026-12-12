@@ -144,10 +144,10 @@
   "sizes": [
    {
     "size": "Default Title",
-    "available": true
+    "available": false
    }
   ],
-  "anyAvailable": true,
+  "anyAvailable": false,
   "tags": [],
   "climate": "all",
   "isNew": false,
@@ -941,10 +941,10 @@
   "sizes": [
    {
     "size": "TU",
-    "available": true
+    "available": false
    }
   ],
-  "anyAvailable": true,
+  "anyAvailable": false,
   "tags": [
    "accessoire",
    "FW26",
