@@ -144,10 +144,10 @@
   "sizes": [
    {
     "size": "Default Title",
-    "available": false
+    "available": true
    }
   ],
-  "anyAvailable": false,
+  "anyAvailable": true,
   "tags": [],
   "climate": "all",
   "isNew": false,
@@ -187,7 +187,6 @@
   ],
   "anyAvailable": true,
   "tags": [
-   "CAPU",
    "chemises",
    "motif",
    "SS26",
@@ -197,7 +196,7 @@
   "climate": "all",
   "isNew": false,
   "onSale": false,
-  "capuPick": true,
+  "capuPick": false,
   "pattern": "patterned",
   "season": "SS26",
   "occasions": [
@@ -1449,7 +1448,7 @@
    },
    {
     "size": "36",
-    "available": true
+    "available": false
    },
    {
     "size": "38",
@@ -2273,6 +2272,7 @@
   ],
   "anyAvailable": true,
   "tags": [
+   "CAPU",
    "FW26",
    "NEWIN",
    "Pantalon",
@@ -2281,7 +2281,7 @@
   "climate": "cold",
   "isNew": true,
   "onSale": false,
-  "capuPick": false,
+  "capuPick": true,
   "pattern": null,
   "season": "FW26",
   "occasions": [],
@@ -2413,6 +2413,7 @@
   "tags": [
    "accessoire",
    "accessoires",
+   "CAPU",
    "Chaussettes - maille côtelé - Marron et blanc",
    "FW26",
    "NEWIN"
@@ -2420,7 +2421,7 @@
   "climate": "cold",
   "isNew": true,
   "onSale": false,
-  "capuPick": false,
+  "capuPick": true,
   "pattern": null,
   "season": "FW26",
   "occasions": [],
@@ -2449,7 +2450,7 @@
    },
    {
     "size": "36",
-    "available": true
+    "available": false
    },
    {
     "size": "38",
@@ -4875,6 +4876,7 @@
   ],
   "anyAvailable": true,
   "tags": [
+   "CAPU",
    "cocktail dress",
    "FW26",
    "NEWIN",
@@ -4884,7 +4886,7 @@
   "climate": "all",
   "isNew": true,
   "onSale": false,
-  "capuPick": false,
+  "capuPick": true,
   "pattern": null,
   "season": "FW26",
   "occasions": [
@@ -7341,7 +7343,6 @@
   ],
   "anyAvailable": true,
   "tags": [
-   "CAPU",
    "manteaux",
    "SS26",
    "travelchic"
@@ -7349,7 +7350,7 @@
   "climate": "all",
   "isNew": false,
   "onSale": false,
-  "capuPick": true,
+  "capuPick": false,
   "pattern": null,
   "season": "SS26",
   "occasions": [
@@ -7628,6 +7629,7 @@
    "bijoux",
    "BOUCLES OREILLES",
    "CAPSULE",
+   "CAPU",
    "ceremonie",
    "cocktail dress",
    "eshop",
@@ -7640,7 +7642,7 @@
   "climate": "warm",
   "isNew": false,
   "onSale": false,
-  "capuPick": false,
+  "capuPick": true,
   "pattern": null,
   "season": "SUMMER25",
   "occasions": [
@@ -8965,7 +8967,6 @@
   "tags": [
    "accessoire",
    "bijoux",
-   "CAPU",
    "ceremonie",
    "FW25",
    "gift",
@@ -8975,7 +8976,7 @@
   "climate": "warm",
   "isNew": true,
   "onSale": false,
-  "capuPick": true,
+  "capuPick": false,
   "pattern": null,
   "season": "SUMMER25",
   "occasions": [
