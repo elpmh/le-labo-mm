@@ -1456,7 +1456,7 @@
    },
    {
     "size": "40",
-    "available": true
+    "available": false
    },
    {
     "size": "42",
@@ -3433,7 +3433,7 @@
   "sizes": [
    {
     "size": "XS",
-    "available": true
+    "available": false
    },
    {
     "size": "S",
@@ -3448,7 +3448,7 @@
     "available": false
    }
   ],
-  "anyAvailable": true,
+  "anyAvailable": false,
   "tags": [
    "FW26",
    "NEWIN",
@@ -3493,7 +3493,7 @@
    },
    {
     "size": "S",
-    "available": true
+    "available": false
    },
    {
     "size": "M",
@@ -5618,10 +5618,10 @@
    },
    {
     "size": "2",
-    "available": true
+    "available": false
    }
   ],
-  "anyAvailable": true,
+  "anyAvailable": false,
   "tags": [
    "Chemise - coupe ample - tartan kaki",
    "chemises",
@@ -9060,7 +9060,7 @@
    },
    {
     "size": "O",
-    "available": true
+    "available": false
    },
    {
     "size": "P",
