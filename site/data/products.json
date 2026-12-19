@@ -1,5 +1,55 @@
 [
  {
+  "id": 10996437385559,
+  "title": "Chemise Boy",
+  "name": "Boy",
+  "category": "Shirts",
+  "categoryFr": "Chemises",
+  "price": 160.0,
+  "colors": [
+   "beige"
+  ],
+  "colorsFr": [
+   "beige"
+  ],
+  "description": "- Chemise ample - Une poche poitrine - Manches longues - Poignets avec 1 bouton doré signature MM - Patte de boutonnage avec boutons dorés signature MM La mannequin en couverture mesure 1m72 et porte une taille 36.",
+  "url": "https://martinmartin-paris.com/products/chemise-boy-beige-chevron",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/FW26CBOYCH0013_FW26JJILCH0013_d2032c20-7a77-4e1a-a125-61bdd4d6fa3f.jpg?v=1784636662",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/FW26CBOYCH0013_FW26JJILCH0013_5_72644afe-de8f-491a-95ce-1eeb876a8aed.jpg?v=1784636659",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/FW26CBOYCH0013_FW26JJILCH0013_1_16ad3f15-6d30-4895-a3f1-edc3c509ae27.jpg?v=1784636664",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/FW26CBOYCH0013_FW26JJILCH0013_7_9d949904-5bb6-4d69-a900-3109dc7b89e9.jpg?v=1784636665"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/FW26CBOYCH0013_FW26JJILCH0013_d2032c20-7a77-4e1a-a125-61bdd4d6fa3f.jpg?v=1784636662",
+  "sizes": [
+   {
+    "size": "1",
+    "available": true
+   },
+   {
+    "size": "2",
+    "available": true
+   }
+  ],
+  "anyAvailable": true,
+  "tags": [
+   "CAPU",
+   "Chemise - coupe ample - beige chevron",
+   "chemises",
+   "FW26",
+   "motif",
+   "NEWIN"
+  ],
+  "climate": "cold",
+  "isNew": true,
+  "onSale": false,
+  "capuPick": true,
+  "pattern": "patterned",
+  "season": "FW26",
+  "occasions": [],
+  "formality": 2
+ },
+ {
   "id": 16045933035863,
   "title": "Le coffret Rouge",
   "name": "Le coffret",
@@ -1503,7 +1553,7 @@
   "sizes": [
    {
     "size": "34",
-    "available": false
+    "available": true
    },
    {
     "size": "36",
@@ -3489,7 +3539,7 @@
   "sizes": [
    {
     "size": "XS",
-    "available": false
+    "available": true
    },
    {
     "size": "S",
