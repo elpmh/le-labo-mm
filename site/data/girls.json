@@ -117,18 +117,14 @@
   "category": "Shirts",
   "categoryFr": "Chemises",
   "price": 160.0,
-  "colors": [
-   "beige"
-  ],
-  "colorsFr": [
-   "beige"
-  ],
-  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/FW26CBOYCH0013_FW26JJILCH0013_d2032c20-7a77-4e1a-a125-61bdd4d6fa3f.jpg?v=1784636662",
-  "url": "https://martinmartin-paris.com/products/chemise-boy-beige-chevron",
+  "colors": [],
+  "colorsFr": [],
+  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/Chemiseboyblancciel_1.jpg?v=1770127688",
+  "url": "https://martinmartin-paris.com/products/chemise-boy-rayures-blanc-ciel",
   "available": true,
-  "persona": "Elle retrousse ses manches et fait avancer les choses. Elle vit en crème et en ivoire, douce mais jamais fragile. Une icône du mardi — la vraie vie, bien menée.",
-  "occasion": "everyday",
-  "palette": "light",
+  "persona": "Elle retrousse ses manches et fait avancer les choses. Elle reste dans les tons et laisse la coupe s'exprimer. On l'attrape entre deux trains, agaçante de fraîcheur.",
+  "occasion": "travel",
+  "palette": "neutral",
   "boldness": "bold",
   "tier": "mid"
  },
