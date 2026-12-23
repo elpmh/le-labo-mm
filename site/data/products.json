@@ -1,5 +1,210 @@
 [
  {
+  "id": 11487230755159,
+  "title": "Pull Connie",
+  "name": "Connie",
+  "category": "Knitwear",
+  "categoryFr": "Mailles",
+  "price": 280.0,
+  "colors": [],
+  "colorsFr": [],
+  "description": "- Pull en cachemire et maille côtelée - Coupe droite - Col roulé - Épaules tombantes - Manches longues droites - Finitions en bord-côtes aux poignets et en bas pull - Patte de boutonnage à l'épaule - Boutons dorés signature MM",
+  "url": "https://martinmartin-paris.com/products/pull-connie-ivoire",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/42_3ced8485-057c-49e3-b4e8-a9bf42084fb3.jpg?v=1798018145",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/39_cecaef7d-6ab7-4c21-89c1-e25e2d6c88e4.jpg?v=1798018145",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/40_86e1a4bb-7974-4ec1-a12c-cc564202b6f0.jpg?v=1798018145",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/41_38bcf344-f655-406e-9279-16cae0bcff35.jpg?v=1798018145"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/42_3ced8485-057c-49e3-b4e8-a9bf42084fb3.jpg?v=1798018145",
+  "sizes": [
+   {
+    "size": "XS",
+    "available": true
+   },
+   {
+    "size": "S",
+    "available": true
+   },
+   {
+    "size": "M",
+    "available": true
+   },
+   {
+    "size": "L",
+    "available": false
+   }
+  ],
+  "anyAvailable": true,
+  "tags": [
+   "CAPU",
+   "FW26",
+   "pull"
+  ],
+  "climate": "cold",
+  "isNew": false,
+  "onSale": false,
+  "capuPick": true,
+  "pattern": null,
+  "season": "FW26",
+  "occasions": [],
+  "formality": 2
+ },
+ {
+  "id": 11487316017495,
+  "title": "Pull Connie",
+  "name": "Connie",
+  "category": "Knitwear",
+  "categoryFr": "Mailles",
+  "price": 280.0,
+  "colors": [],
+  "colorsFr": [],
+  "description": "- Pull en cachemire et maille côtelée - Coupe droite - Col roulé - Épaules tombantes - Manches longues droites - Finitions en bord-côtes aux poignets et en bas pull - Patte de boutonnage à l'épaule - Boutons dorés signature MM",
+  "url": "https://martinmartin-paris.com/products/pull-connie-noir-airelles",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/45.jpg?v=1798018252",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/43_d5378865-c18f-4111-9f01-9f1cb71a11cd.jpg?v=1798018252",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/47_c14d2428-61ee-4ed0-8313-8a79a0680038.jpg?v=1798018257",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/44_43245cbd-b84a-4c44-b101-9831300f5cd1.jpg?v=1798018252",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/48_e10582cf-9157-4d3b-8cc1-47ee2787504a.jpg?v=1798018256"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/45.jpg?v=1798018252",
+  "sizes": [
+   {
+    "size": "XS",
+    "available": false
+   },
+   {
+    "size": "S",
+    "available": false
+   },
+   {
+    "size": "M",
+    "available": false
+   },
+   {
+    "size": "L",
+    "available": false
+   }
+  ],
+  "anyAvailable": false,
+  "tags": [
+   "CAPU",
+   "FW26",
+   "pull"
+  ],
+  "climate": "cold",
+  "isNew": false,
+  "onSale": false,
+  "capuPick": true,
+  "pattern": null,
+  "season": "FW26",
+  "occasions": [],
+  "formality": 2
+ },
+ {
+  "id": 16097743929687,
+  "title": "Pantalon Clarck",
+  "name": "Clarck",
+  "category": "Other",
+  "categoryFr": "Autres",
+  "price": 280.0,
+  "colors": [],
+  "colorsFr": [],
+  "description": "- Pantalon coupe droite - Passants sur ceinture, détails boutons-pression dorés - Poche italienne - Poches dos passepoilées - Fente au bas de la jambe, bouton-pression signature MM",
+  "url": "https://martinmartin-paris.com/products/pantalon-clarck-1",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/51_639c740a-44ca-46fc-b812-ddd8308480c4.jpg?v=1798018974",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/49_329d3bf1-caf2-434a-b62a-3d233113eacf.jpg?v=1798018974",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/50_eb852344-d87e-4af7-90ad-ecd49055bf2c.jpg?v=1798018974"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/51_639c740a-44ca-46fc-b812-ddd8308480c4.jpg?v=1798018974",
+  "sizes": [
+   {
+    "size": "34",
+    "available": false
+   },
+   {
+    "size": "36",
+    "available": false
+   },
+   {
+    "size": "38",
+    "available": false
+   },
+   {
+    "size": "40",
+    "available": false
+   },
+   {
+    "size": "42",
+    "available": false
+   }
+  ],
+  "anyAvailable": false,
+  "tags": [],
+  "climate": "all",
+  "isNew": false,
+  "onSale": false,
+  "capuPick": false,
+  "pattern": null,
+  "season": null,
+  "occasions": [],
+  "formality": 2
+ },
+ {
+  "id": 16097720926551,
+  "title": "Pantalon Clarck",
+  "name": "Clarck",
+  "category": "Other",
+  "categoryFr": "Autres",
+  "price": 280.0,
+  "colors": [],
+  "colorsFr": [],
+  "description": "- Pantalon coupe droite - Passants sur ceinture, détails boutons-pression dorés - Poche italienne - Poches dos passepoilées - Fente au bas de la jambe, bouton-pression signature MM",
+  "url": "https://martinmartin-paris.com/products/pantalon-clarck",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/46_9f9632b5-1711-4866-a1d0-9626b6eba952.jpg?v=1798018635",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/clarck_noir_4_a11a7884-38b5-4bc9-be5d-65b8a7e5a4a6.jpg?v=1798018628",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/clarck_noir_7_c119799e-b5f8-43c3-8e68-f8a589cbd6f0.jpg?v=1798018629",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/Clarck_noir_5_9e48a185-e75e-41bf-9020-bedf4ab4c59c.jpg?v=1798018630",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/45_3d2093f1-5f87-41f4-9d26-2553f6660697.jpg?v=1798018647"
+  ],
+  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/46_9f9632b5-1711-4866-a1d0-9626b6eba952.jpg?v=1798018635",
+  "sizes": [
+   {
+    "size": "34",
+    "available": false
+   },
+   {
+    "size": "36",
+    "available": false
+   },
+   {
+    "size": "38",
+    "available": false
+   },
+   {
+    "size": "40",
+    "available": false
+   },
+   {
+    "size": "42",
+    "available": false
+   }
+  ],
+  "anyAvailable": false,
+  "tags": [],
+  "climate": "all",
+  "isNew": false,
+  "onSale": false,
+  "capuPick": false,
+  "pattern": null,
+  "season": null,
+  "occasions": [],
+  "formality": 2
+ },
+ {
   "id": 10996437385559,
   "title": "Chemise Boy",
   "name": "Boy",
@@ -360,63 +565,6 @@
    "travel"
   ],
   "formality": 2
- },
- {
-  "id": 10591751766359,
-  "title": "Robe Kylie",
-  "name": "Kylie",
-  "category": "Dresses",
-  "categoryFr": "Robes",
-  "price": 290.0,
-  "colors": [],
-  "colorsFr": [],
-  "description": "- Robe courte - Coupe ajustée - Manches longues et près du corps - Décolleté profond en V - Fronces à la taille - Détail central avec boutons dorés signature MM",
-  "url": "https://martinmartin-paris.com/products/robe-kylie-noir",
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/RobeKylienoir_3.jpg?v=1772445544",
-   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/RobeKylienoir_2.jpg?v=1772445544",
-   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/RobeKylienoir_4.jpg?v=1772445544",
-   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/RobeKylienoir_1.jpg?v=1772445544"
-  ],
-  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/RobeKylienoir_3.jpg?v=1772445544",
-  "sizes": [
-   {
-    "size": "34",
-    "available": true
-   },
-   {
-    "size": "36",
-    "available": true
-   },
-   {
-    "size": "38",
-    "available": true
-   },
-   {
-    "size": "40",
-    "available": true
-   },
-   {
-    "size": "42",
-    "available": true
-   }
-  ],
-  "anyAvailable": true,
-  "tags": [
-   "cocktail dress",
-   "Robe",
-   "SS26"
-  ],
-  "climate": "all",
-  "isNew": false,
-  "onSale": false,
-  "capuPick": false,
-  "pattern": null,
-  "season": "SS26",
-  "occasions": [
-   "event"
-  ],
-  "formality": 4
  },
  {
   "id": 10537564340567,
@@ -1516,6 +1664,7 @@
   "anyAvailable": true,
   "tags": [
    "CAPU",
+   "cocktail dress",
    "FW26",
    "NEWIN",
    "robe",
@@ -1527,8 +1676,10 @@
   "capuPick": true,
   "pattern": null,
   "season": "FW26",
-  "occasions": [],
-  "formality": 3
+  "occasions": [
+   "event"
+  ],
+  "formality": 4
  },
  {
   "id": 10996432535895,
@@ -2150,14 +2301,14 @@
   "sizes": [
    {
     "size": "1",
-    "available": false
+    "available": true
    },
    {
     "size": "2",
-    "available": false
+    "available": true
    }
   ],
-  "anyAvailable": false,
+  "anyAvailable": true,
   "tags": [
    "CAPU",
    "Chemise - coupe ample - tartan beige",
@@ -2263,6 +2414,7 @@
   ],
   "anyAvailable": true,
   "tags": [
+   "cocktail dress",
    "FW26",
    "NEWIN",
    "top",
@@ -2274,8 +2426,10 @@
   "capuPick": false,
   "pattern": null,
   "season": "FW26",
-  "occasions": [],
-  "formality": 2
+  "occasions": [
+   "event"
+  ],
+  "formality": 4
  },
  {
   "id": 10996432568663,
@@ -2856,6 +3010,7 @@
   "anyAvailable": true,
   "tags": [
    "Blouse - épaulettes - noire",
+   "cocktail dress",
    "FW26",
    "hauts",
    "NEWIN",
@@ -2867,8 +3022,10 @@
   "capuPick": false,
   "pattern": null,
   "season": "FW26",
-  "occasions": [],
-  "formality": 2
+  "occasions": [
+   "event"
+  ],
+  "formality": 4
  },
  {
   "id": 10996432994647,
@@ -3228,6 +3385,7 @@
   ],
   "anyAvailable": true,
   "tags": [
+   "cocktail dress",
    "FW26",
    "Jupe",
    "Jupe - crayon - similicuir",
@@ -3239,8 +3397,10 @@
   "capuPick": false,
   "pattern": null,
   "season": "FW26",
-  "occasions": [],
-  "formality": 2
+  "occasions": [
+   "event"
+  ],
+  "formality": 4
  },
  {
   "id": 10996430963031,
@@ -3495,10 +3655,10 @@
    },
    {
     "size": "L",
-    "available": true
+    "available": false
    }
   ],
-  "anyAvailable": true,
+  "anyAvailable": false,
   "tags": [
    "FW26",
    "NEWIN",
@@ -5046,6 +5206,7 @@
   ],
   "anyAvailable": true,
   "tags": [
+   "cocktail dress",
    "FW26",
    "NEWIN",
    "robe",
@@ -5057,8 +5218,10 @@
   "capuPick": false,
   "pattern": null,
   "season": "FW26",
-  "occasions": [],
-  "formality": 3
+  "occasions": [
+   "event"
+  ],
+  "formality": 4
  },
  {
   "id": 10996438729047,
@@ -5106,6 +5269,7 @@
   "anyAvailable": true,
   "tags": [
    "CAPU",
+   "cocktail dress",
    "FW26",
    "NEWIN",
    "robe",
@@ -5117,8 +5281,10 @@
   "capuPick": true,
   "pattern": null,
   "season": "FW26",
-  "occasions": [],
-  "formality": 3
+  "occasions": [
+   "event"
+  ],
+  "formality": 4
  },
  {
   "id": 10996436992343,
@@ -5573,10 +5739,10 @@
    },
    {
     "size": "2",
-    "available": false
+    "available": true
    }
   ],
-  "anyAvailable": false,
+  "anyAvailable": true,
   "tags": [
    "Chemise - coupe ample - carreaux bleus",
    "chemises",
@@ -7261,7 +7427,7 @@
    },
    {
     "size": "38",
-    "available": false
+    "available": true
    },
    {
     "size": "40",
