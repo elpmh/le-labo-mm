@@ -233,10 +233,10 @@
    },
    {
     "size": "2",
-    "available": false
+    "available": true
    }
   ],
-  "anyAvailable": false,
+  "anyAvailable": true,
   "tags": [
    "CAPU",
    "Chemise - coupe ample - beige chevron",
@@ -853,7 +853,7 @@
    },
    {
     "size": "34",
-    "available": false
+    "available": true
    },
    {
     "size": "36",
@@ -861,7 +861,7 @@
    },
    {
     "size": "36",
-    "available": false
+    "available": true
    },
    {
     "size": "38",
@@ -869,7 +869,7 @@
    },
    {
     "size": "38",
-    "available": false
+    "available": true
    },
    {
     "size": "40",
@@ -877,10 +877,10 @@
    },
    {
     "size": "40",
-    "available": false
+    "available": true
    }
   ],
-  "anyAvailable": false,
+  "anyAvailable": true,
   "tags": [],
   "climate": "all",
   "isNew": false,
@@ -2833,7 +2833,7 @@
    },
    {
     "size": "40",
-    "available": false
+    "available": true
    },
    {
     "size": "42",
@@ -3418,11 +3418,11 @@
   "description": "- Coupe ample et droit en maille - Col rond - Manches larges et mi-longues - Goutte au milieu dos avec - 2 boutons pressions dorés signature MM La mannequin en couverture mesure 1m72 et porte une taille 1",
   "url": "https://martinmartin-paris.com/products/top-lili-gris",
   "images": [
-   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0705_toplili_jimmaillegris_6747e810-57c3-4ea3-8739-498baa2bd2f8.jpg?v=1784738021",
    "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0720_BasseDef_85893dff-8644-4ef6-8c31-fbe62a0b343a.jpg?v=1784738040",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0705_toplili_jimmaillegris_6747e810-57c3-4ea3-8739-498baa2bd2f8.jpg?v=1784738021",
    "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0705_toplili_jimmaillegris_14ff6d0e-05bd-406e-9db6-ff7545334655.jpg?v=1784738029"
   ],
-  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0705_toplili_jimmaillegris_6747e810-57c3-4ea3-8739-498baa2bd2f8.jpg?v=1784738021",
+  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0720_BasseDef_85893dff-8644-4ef6-8c31-fbe62a0b343a.jpg?v=1784738040",
   "sizes": [
    {
     "size": "1",
@@ -3699,7 +3699,7 @@
   "sizes": [
    {
     "size": "XS",
-    "available": true
+    "available": false
    },
    {
     "size": "S",
@@ -3913,13 +3913,13 @@
   "description": "- Veste type saharienne sans manches - Coupe droite - Col tailleur - Fermeture croisée par trois boutons dorés signature MM - Quatre poches plaquées à rabat - Ceinture amovible à nouer pour marquer la taille - Entièrement doublée La mannequin en couverture mesure 1m72 et porte une taille 0.",
   "url": "https://martinmartin-paris.com/products/veste-prosper-camel",
   "images": [
-   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0179_BasseDef.jpg?v=1784647772",
    "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0186_BasseDef.jpg?v=1784647774",
+   "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0179_BasseDef.jpg?v=1784647772",
    "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0191_BasseDef.jpg?v=1784647776",
    "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0192_BasseDef.jpg?v=1784647778",
    "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0194_BasseDef.jpg?v=1784647782"
   ],
-  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0179_BasseDef.jpg?v=1784647772",
+  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260701_MartinMartin_0186_BasseDef.jpg?v=1784647774",
   "sizes": [
    {
     "size": "0",
@@ -6616,7 +6616,7 @@
    },
    {
     "size": "38",
-    "available": false
+    "available": true
    },
    {
     "size": "40",
@@ -8433,7 +8433,7 @@
    },
    {
     "size": "38",
-    "available": false
+    "available": true
    },
    {
     "size": "38",
@@ -8457,7 +8457,7 @@
    },
    {
     "size": "40",
-    "available": false
+    "available": true
    },
    {
     "size": "40",
@@ -8481,7 +8481,7 @@
    },
    {
     "size": "42",
-    "available": false
+    "available": true
    },
    {
     "size": "42",
@@ -8505,7 +8505,7 @@
    },
    {
     "size": "44",
-    "available": false
+    "available": true
    },
    {
     "size": "44",
@@ -9176,10 +9176,10 @@
   "sizes": [
    {
     "size": "Default Title",
-    "available": false
+    "available": true
    }
   ],
-  "anyAvailable": false,
+  "anyAvailable": true,
   "tags": [
    "accessoire",
    "bijoux",
