@@ -57,17 +57,17 @@
   "categoryFr": "Tops",
   "price": 150.0,
   "colors": [
-   "white"
+   "black"
   ],
   "colorsFr": [
-   "blanc"
+   "noir"
   ],
-  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/20260630_MartinMartin_1081_BasseDef.jpg?v=1784738623",
-  "url": "https://martinmartin-paris.com/products/top-anna-blanc",
+  "image": "https://cdn.shopify.com/s/files/1/0561/3528/6934/files/FW26TANNJG001_FW26JJULJG001_4_d7baf234-09f4-4efe-ad9a-b9c69760101b.jpg?v=1784738419",
+  "url": "https://martinmartin-paris.com/products/top-anna-noir",
   "available": true,
-  "persona": "Elle reste simple pour laisser chanter le reste. Elle vit en crème et en ivoire, douce mais jamais fragile. Une icône du mardi — la vraie vie, bien menée.",
+  "persona": "Elle reste simple pour laisser chanter le reste. Sa palette tient de l'encre et de l'ombre — elle gomme la couleur. Une icône du mardi — la vraie vie, bien menée.",
   "occasion": "everyday",
-  "palette": "light",
+  "palette": "dark",
   "boldness": "quiet",
   "tier": "mid"
  },
