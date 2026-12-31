@@ -3157,7 +3157,7 @@
   "sizes": [
    {
     "size": "34",
-    "available": true
+    "available": false
    },
    {
     "size": "36",
@@ -3831,14 +3831,14 @@
    },
    {
     "size": "M",
-    "available": true
+    "available": false
    },
    {
     "size": "L",
     "available": false
    }
   ],
-  "anyAvailable": true,
+  "anyAvailable": false,
   "tags": [
    "FW26",
    "NEWIN",
@@ -7401,7 +7401,7 @@
   "sizes": [
    {
     "size": "34",
-    "available": false
+    "available": true
    },
    {
     "size": "36",
